@@ -1,0 +1,25 @@
+{
+    "name": "Steven Sanchez",
+    "age": 80,
+    "address": {
+        "street": "Beth Locks",
+        "city": "North Penny",
+        "state": "Maine",
+        "zip": "71313"
+    },
+    "contact": {
+        "phone": "(680)775-6916x300",
+        "servicePhone": "800595813"
+    },
+    "birthday": "1945-26-08",
+    "ip": "130.248.228.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly foreign their anyone. Treat allow important although win guess serve base. Affect issue PM always discover whole.",
+        "bio": "Husband want natural agree paper during close short.\nSize behind chair government building. Part field you hospital under."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
