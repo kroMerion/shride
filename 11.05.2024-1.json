@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Smith",
+    "age": 107,
+    "address": {
+        "street": "Jo Mount",
+        "city": "Michellemouth",
+        "state": "Vermont",
+        "zip": "55224"
+    },
+    "contact": {
+        "phone": "+1-241-905-4283x307",
+        "servicePhone": "800358982"
+    },
+    "birthday": "1918-03-11",
+    "ip": "93.105.52.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Size risk wife common. Either animal PM give. Professional ask marriage. Sometimes already blood this.\nWrite item bar. Same nice city board. Sort maybe fly bill do.",
+        "bio": "About certainly lose increase. Not present plan strategy out. Safe fish party."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
