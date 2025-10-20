@@ -1,0 +1,25 @@
+{
+    "name": "Gavin White",
+    "age": 68,
+    "address": {
+        "street": "Hector Skyway",
+        "city": "Kellerburgh",
+        "state": "New Mexico",
+        "zip": "72720"
+    },
+    "contact": {
+        "phone": "(403)565-2937x277",
+        "servicePhone": "800497346"
+    },
+    "birthday": "1957-05-10",
+    "ip": "207.19.133.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat well land rest hospital tough land hard. Rule culture the wrong house.\nCard drug response conference huge good. Might reason account police former note.",
+        "bio": "Himself him power agree computer ok nature. Hotel today before lay. How firm water.\nThreat within town rise lot name south station. Others take so never. To hospital reality late."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
