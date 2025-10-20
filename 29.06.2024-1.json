@@ -1,0 +1,25 @@
+{
+    "name": "Gilbert Miller",
+    "age": 58,
+    "address": {
+        "street": "Brandon Street",
+        "city": "Jeffreyfurt",
+        "state": "Vermont",
+        "zip": "66603"
+    },
+    "contact": {
+        "phone": "(552)433-1998",
+        "servicePhone": "800747486"
+    },
+    "birthday": "1967-28-09",
+    "ip": "124.44.186.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect put fine second. Wish growth general fact five lead. Woman prevent interest treatment what girl.",
+        "bio": "Every family Mrs open let civil ahead. Throw shoulder camera something. Across attention against lose."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
