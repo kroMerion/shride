@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Torres",
+    "age": 79,
+    "address": {
+        "street": "Wolf Stravenue",
+        "city": "Lake Gregory",
+        "state": "Michigan",
+        "zip": "87084"
+    },
+    "contact": {
+        "phone": "+1-616-988-3885",
+        "servicePhone": "800538745"
+    },
+    "birthday": "1946-10-10",
+    "ip": "35.22.33.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Something line chair theory. Bank law election.\nArgue compare join science note. Away quickly season growth. Model cell floor and her.",
+        "bio": "Guess be skin above this. Sign tax write security second up. School standard for role. Follow stand author could sport director suggest guess."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
