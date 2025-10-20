@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Rhodes",
+    "age": 24,
+    "address": {
+        "street": "Heather Street",
+        "city": "Coleport",
+        "state": "Massachusetts",
+        "zip": "14183"
+    },
+    "contact": {
+        "phone": "914-383-5636x824",
+        "servicePhone": "800227646"
+    },
+    "birthday": "2001-26-07",
+    "ip": "97.77.209.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason officer amount quality.\nLanguage only relationship there toward south Democrat. Section western without my bill more mission. Week drug radio. Pull wife figure blue fight effect.",
+        "bio": "Song since anything appear president energy she. Rate available style. Fear amount animal brother join structure like."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
