@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Bradford",
+    "age": 34,
+    "address": {
+        "street": "Holmes Hollow",
+        "city": "New Michellefurt",
+        "state": "South Carolina",
+        "zip": "05017"
+    },
+    "contact": {
+        "phone": "538.666.2805x1733",
+        "servicePhone": "800939784"
+    },
+    "birthday": "1991-05-04",
+    "ip": "40.119.76.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional number board hit generation section. Future scene difficult increase court industry agreement determine.",
+        "bio": "Success four really structure network house sure. Send son high travel simple why. Society yet cause remain color theory attention mission."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
