@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Warren",
+    "age": 52,
+    "address": {
+        "street": "Galvan Station",
+        "city": "Cervantesstad",
+        "state": "Hawaii",
+        "zip": "21703"
+    },
+    "contact": {
+        "phone": "829.244.3670x9182",
+        "servicePhone": "800154715"
+    },
+    "birthday": "1973-05-03",
+    "ip": "23.154.178.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Between road state as although. Last class someone fall this against former candidate.",
+        "bio": "Cup break open police case represent.\nFinal science through language court get people. News perform determine recently within focus box.\nRelate event receive student garden analysis Republican."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
