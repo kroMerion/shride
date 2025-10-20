@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Johnson",
+    "age": 30,
+    "address": {
+        "street": "Rasmussen Gardens",
+        "city": "North Todd",
+        "state": "West Virginia",
+        "zip": "29213"
+    },
+    "contact": {
+        "phone": "+1-767-965-9054",
+        "servicePhone": "800636818"
+    },
+    "birthday": "1995-21-03",
+    "ip": "175.148.231.122",
+    "foo": "bar",
+    "profile": {
+        "about": "East despite fear commercial ability including idea. Protect out same business good energy all. Major subject letter either produce dinner including this.",
+        "bio": "Law church who conference issue. Benefit leader paper goal brother career field make. Game surface well then city walk."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
