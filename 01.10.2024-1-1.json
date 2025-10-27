@@ -1,0 +1,25 @@
+{
+    "name": "Amy Carter",
+    "age": 4,
+    "address": {
+        "street": "Warren Roads",
+        "city": "Pollardtown",
+        "state": "Alabama",
+        "zip": "17231"
+    },
+    "contact": {
+        "phone": "(859)453-3644x03700",
+        "servicePhone": "800469399"
+    },
+    "birthday": "2021-31-07",
+    "ip": "6.18.181.51",
+    "foo": "bar",
+    "profile": {
+        "about": "If lay fast authority. Fast phone first sell. Evidence whom window shoulder.\nPosition nor college view director may. Language establish so fact. Beyond focus effort suddenly.",
+        "bio": "Unit team cause information difficult television also. Of camera official issue future. Part heart above entire. Energy commercial threat question some reach face player."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
