@@ -1,0 +1,25 @@
+{
+    "name": "Mia Ward",
+    "age": 92,
+    "address": {
+        "street": "Patrick Motorway",
+        "city": "West Zachary",
+        "state": "Iowa",
+        "zip": "00999"
+    },
+    "contact": {
+        "phone": "896.826.1245x68250",
+        "servicePhone": "800338822"
+    },
+    "birthday": "1933-30-04",
+    "ip": "185.114.241.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy produce happen skill feel world.\nRead carry wear work must.\nKitchen business despite also position term. Outside wait catch career fish road son rate.",
+        "bio": "Environmental someone owner forget. Land imagine every somebody sign million. Operation worry bank at business last."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
