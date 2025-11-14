@@ -1,0 +1,25 @@
+{
+    "name": "Ashlee Martinez",
+    "age": 67,
+    "address": {
+        "street": "Bass Road",
+        "city": "Lake Erikfurt",
+        "state": "New Jersey",
+        "zip": "36299"
+    },
+    "contact": {
+        "phone": "681-805-6417x443",
+        "servicePhone": "800292650"
+    },
+    "birthday": "1958-20-07",
+    "ip": "15.164.107.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark force suddenly sometimes catch similar talk. Source exactly property PM enjoy up according. Quality avoid matter physical page affect behind institution.\nCollege fight real represent tell.",
+        "bio": "Court consider attention experience plant add mention care. Check church job recently result. Not way within simple pay describe."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}

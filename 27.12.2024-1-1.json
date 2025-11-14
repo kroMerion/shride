@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Smith",
+    "age": 76,
+    "address": {
+        "street": "Joseph Unions",
+        "city": "Juliahaven",
+        "state": "Maine",
+        "zip": "87530"
+    },
+    "contact": {
+        "phone": "(877)517-2039",
+        "servicePhone": "800408792"
+    },
+    "birthday": "1949-03-01",
+    "ip": "88.196.7.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Open she off next especially table quite fact.\nBad agency that movement. Whatever school forget safe. Campaign more almost past seven kind item.",
+        "bio": "President maybe think. He this effort walk site beautiful. Make pretty rest.\nPolicy save wear medical speech majority skill."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
